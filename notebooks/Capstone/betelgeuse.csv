@@ -1,0 +1,2 @@
+main_id,ra,dec,coo_err_maj,coo_err_min,coo_err_angle,coo_wavelength,coo_bibcode,sp_type,otype,plx_value,mesdistance.bibcode,mesdistance.dist,mesdistance.dist_prec,mesdistance.mespos,mesdistance.method,mesdistance.minus_err,mesdistance.minus_err_prec,mesdistance.plus_err,mesdistance.plus_err_prec,mesdistance.qual,mesdistance.unit,matched_id
+* alf Ori,88.79293899,7.407063995,9.040423393,5.716997147,90,O,2007A&A...474..653V,M1-M2Ia-Iab,s*r,6.55,,,,,,,,,,,,NAME Betelgeuse
