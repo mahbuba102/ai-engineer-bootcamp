@@ -222,5 +222,9 @@ __marimo__/
 qdrant_data/
 
 
+### Postgres
+postgres_data/pgdata/
+
+
 ###local data 
 data/
